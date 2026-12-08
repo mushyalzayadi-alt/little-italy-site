@@ -30,7 +30,10 @@
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": ["Store", "ConvenienceStore"],
+      "@type": [
+        "Store",
+        "ConvenienceStore"
+      ],
       "@id": "https://littleitalysmokevape.com/#store",
       "name": "Little Italy Smoke & Vape",
       "alternateName": "Little Italy Smoke & Market",
@@ -46,27 +49,97 @@
         "postalCode": "92101",
         "addressCountry": "US"
       },
-      "geo": { "@type": "GeoCoordinates", "latitude": 32.7244858, "longitude": -117.1672658 },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 32.7244858,
+        "longitude": -117.1672658
+      },
       "hasMap": "https://www.google.com/maps/search/?api=1&query=Little+Italy+Smoke+%26+Vape&query_place_id=ChIJuR_7BgtV2YARfAlazUh6-Gw",
-      "openingHoursSpecification": [{
-        "@type": "OpeningHoursSpecification",
-        "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
-        "opens": "00:00",
-        "closes": "23:59"
-      }],
-      "areaServed": ["Little Italy","Downtown San Diego","Gaslamp Quarter","East Village","Bankers Hill","Mission Hills","Hillcrest","San Diego International Airport"],
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "opens": "00:00",
+          "closes": "23:59"
+        }
+      ],
+      "areaServed": [
+        "Little Italy",
+        "Downtown San Diego",
+        "Gaslamp Quarter",
+        "East Village",
+        "Bankers Hill",
+        "Mission Hills",
+        "Hillcrest",
+        "San Diego International Airport"
+      ],
       "keywords": "smoke shop, vape shop, 24 hour smoke shop, convenience store, lottery retailer, San Diego",
-      "sameAs": ["https://www.google.com/maps/search/?api=1&query=Little+Italy+Smoke+%26+Vape&query_place_id=ChIJuR_7BgtV2YARfAlazUh6-Gw"]
+      "sameAs": [
+        "https://www.google.com/maps/search/?api=1&query=Little+Italy+Smoke+%26+Vape&query_place_id=ChIJuR_7BgtV2YARfAlazUh6-Gw",
+        "https://maps.google.com/maps?cid=7852160403421923708"
+      ],
+      "paymentAccepted": "Cash, Credit Card",
+      "currenciesAccepted": "USD"
     },
     {
       "@type": "FAQPage",
       "mainEntity": [
-        {"@type":"Question","name":"Are you really open 24 hours?","acceptedAnswer":{"@type":"Answer","text":"Yes. Little Italy Smoke & Vape is open 24 hours a day, 7 days a week, at 1835 Columbia St in Little Italy, San Diego."}},
-        {"@type":"Question","name":"How close are you to San Diego Airport?","acceptedAnswer":{"@type":"Answer","text":"About 5 minutes by car. We are the closest 24-hour smoke shop and market to San Diego International Airport and the waterfront hotels."}},
-        {"@type":"Question","name":"Do you sell lottery tickets?","acceptedAnswer":{"@type":"Answer","text":"Yes. We are a California Lottery retailer with Scratchers and draw games, and we can check your tickets at the counter."}},
-        {"@type":"Question","name":"What do I need to buy vape or tobacco products?","acceptedAnswer":{"@type":"Answer","text":"You must be 21 or older with a valid government ID. We check every time."}},
-        {"@type":"Question","name":"Can I get snacks and groceries late at night?","acceptedAnswer":{"@type":"Answer","text":"Yes. Cold drinks, iced coffee, snacks and grocery basics are available any hour, day or night."}},
-        {"@type":"Question","name":"Do you deliver?","acceptedAnswer":{"@type":"Answer","text":"Yes. Order from Little Italy Smoke & Vape on DoorDash or Uber Eats for delivery around downtown San Diego. Age-restricted items require ID at delivery."}}
+        {
+          "@type": "Question",
+          "name": "Are you really open 24 hours?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Little Italy Smoke & Vape is open 24 hours a day, 7 days a week, at 1835 Columbia St in Little Italy, San Diego."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How close are you to San Diego Airport?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "About 5 minutes by car. We are the closest 24-hour smoke shop and market to San Diego International Airport and the waterfront hotels."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you sell lottery tickets?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. We are a California Lottery retailer with Scratchers and draw games, and we can check your tickets at the counter."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What do I need to buy vape or tobacco products?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You must be 21 or older with a valid government ID. We check every time."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I get snacks and groceries late at night?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Cold drinks, iced coffee, snacks and grocery basics are available any hour, day or night."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you deliver?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Order from Little Italy Smoke & Vape on DoorDash or Uber Eats for delivery around downtown San Diego. Age-restricted items require ID at delivery."
+          }
+        }
       ]
     }
   ]
@@ -245,6 +318,13 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}
 </div>
 </section>
 
+<section aria-labelledby="said" style="padding-top:0">
+<div class="wrap">
+<h2 id="said" class="disp" style="font-size:clamp(40px,5vw,64px);margin:0 0 24px">What customers say</h2>
+<div style="display:flex;flex-wrap:wrap;gap:16px"><figure style="flex:1 1 280px;min-width:0;margin:0;padding:24px;background:#1A1916;border:1px solid #2A2824"><div aria-label="5 out of 5 stars" role="img" style="color:#3DB2FF;letter-spacing:2px">★★★★★</div><blockquote style="margin:12px 0;font-size:17px;line-height:1.5">“Love the two floors! So many options! Amazing help, would definitely come again. Good selection. 10/10.”</blockquote><figcaption class="mono muted" style="font-size:12px">Amber C. · Google review</figcaption></figure><figure style="flex:1 1 280px;min-width:0;margin:0;padding:24px;background:#1A1916;border:1px solid #2A2824"><div aria-label="5 out of 5 stars" role="img" style="color:#3DB2FF;letter-spacing:2px">★★★★★</div><blockquote style="margin:12px 0;font-size:17px;line-height:1.5">“Great new smoke shop in Little Italy. Tons of options for vapes, snacks and they’re open late.”</blockquote><figcaption class="mono muted" style="font-size:12px">Izabela R. · Google review</figcaption></figure><figure style="flex:1 1 280px;min-width:0;margin:0;padding:24px;background:#1A1916;border:1px solid #2A2824"><div aria-label="5 out of 5 stars" role="img" style="color:#3DB2FF;letter-spacing:2px">★★★★★</div><blockquote style="margin:12px 0;font-size:17px;line-height:1.5">“Amazing shop! Highly recommend. Takes cash and card. Staff is amazing, selection is everything you could ask for.”</blockquote><figcaption class="mono muted" style="font-size:12px">Clay Y. · Google review</figcaption></figure><figure style="flex:1 1 280px;min-width:0;margin:0;padding:24px;background:#1A1916;border:1px solid #2A2824"><div aria-label="5 out of 5 stars" role="img" style="color:#3DB2FF;letter-spacing:2px">★★★★★</div><blockquote style="margin:12px 0;font-size:17px;line-height:1.5">“Good customer service, nice clean store. Got everything I needed in this store.”</blockquote><figcaption class="mono muted" style="font-size:12px">Nas · Google review</figcaption></figure><figure style="flex:1 1 280px;min-width:0;margin:0;padding:24px;background:#1A1916;border:1px solid #2A2824"><div aria-label="5 out of 5 stars" role="img" style="color:#3DB2FF;letter-spacing:2px">★★★★★</div><blockquote style="margin:12px 0;font-size:17px;line-height:1.5">“Came in late and he was really helpful! Really chill place, snacks upstairs.”</blockquote><figcaption class="mono muted" style="font-size:12px">Anthony P. · Google review</figcaption></figure></div>
+</div>
+</section>
+
 <section id="faq" class="faq" aria-labelledby="faqh">
 <div class="wrap">
 <h2 id="faqh" class="disp h2" style="flex:1 1 340px">Good<br>questions.</h2>
@@ -284,7 +364,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}
 
 <footer>
 <div class="wrap">
-<nav aria-label="Pages" style="display:flex;flex-wrap:wrap;gap:8px 20px"><a href="/" style="text-decoration:none;display:inline-flex;align-items:center;min-height:44px">Home</a><a href="/vape-shop/" style="text-decoration:none;display:inline-flex;align-items:center;min-height:44px">Vape shop</a><a href="/glass-hookah-cigars/" style="text-decoration:none;display:inline-flex;align-items:center;min-height:44px">Glass, hookah &amp; cigars</a><a href="/market/" style="text-decoration:none;display:inline-flex;align-items:center;min-height:44px">24-hour market</a><a href="/lottery/" style="text-decoration:none;display:inline-flex;align-items:center;min-height:44px">California Lottery</a><a href="/24-hour-smoke-shop-near-airport/" style="text-decoration:none;display:inline-flex;align-items:center;min-height:44px">Near the airport</a><a href="/blog/" style="text-decoration:none;display:inline-flex;align-items:center;min-height:44px">Blog</a></nav>
+<nav aria-label="Pages" style="display:flex;flex-wrap:wrap;gap:8px 20px"><a href="/" style="text-decoration:none;display:inline-flex;align-items:center;min-height:44px">Home</a><a href="/vape-shop/" style="text-decoration:none;display:inline-flex;align-items:center;min-height:44px">Vape shop</a><a href="/glass-hookah-cigars/" style="text-decoration:none;display:inline-flex;align-items:center;min-height:44px">Glass, hookah &amp; cigars</a><a href="/market/" style="text-decoration:none;display:inline-flex;align-items:center;min-height:44px">24-hour market</a><a href="/lottery/" style="text-decoration:none;display:inline-flex;align-items:center;min-height:44px">California Lottery</a><a href="/24-hour-smoke-shop-near-airport/" style="text-decoration:none;display:inline-flex;align-items:center;min-height:44px">Near the airport</a><a href="/blog/" style="text-decoration:none;display:inline-flex;align-items:center;min-height:44px">Blog</a><a href="/about/" style="text-decoration:none;display:inline-flex;align-items:center;min-height:44px">About</a></nav>
 <span>Little Italy Smoke &amp; Vape · 1835 Columbia St, San Diego, CA 92101 · (619) 212-6849 · Open 24/7</span>
 <span>Tobacco and vape sales 21+ with valid ID. Lottery 18+.</span>
 </div>
