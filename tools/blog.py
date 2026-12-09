@@ -54,7 +54,7 @@ def post(slug,title,h1,desc,date,img,img_alt,paras,cta_text,cta_href,cta_label,s
     body=f'''<article class="wrap art" style="padding-top:64px;padding-bottom:96px">
 <p class="mono muted" style="font-size:13px"><a href="/blog/" style="color:inherit">Blog</a> · <time datetime="{date}">{__import__("datetime").date.fromisoformat(date).strftime("%B %-d, %Y")}</time></p>
 <h1 class="disp" style="font-size:clamp(48px,7vw,88px);margin:16px 0 32px">{h1}</h1>
-<img src="/images/{img}" alt="{img_alt}" width="900" height="600" style="width:100%;height:auto;max-height:420px;object-fit:cover;border:1px solid #2A2824;margin-bottom:32px" loading="lazy">
+<img src="/images/{img.rsplit('.',1)[0]}.webp" alt="{img_alt}" width="900" height="600" style="width:100%;height:auto;max-height:420px;object-fit:cover;border:1px solid #2A2824;margin-bottom:32px" loading="lazy">
 {paras}
 <div class="cta"><p>{cta_text}</p><a class="btn btn-accent" href="{cta_href}">{cta_label}</a></div>
 {src}
@@ -67,7 +67,7 @@ def index(posts):
     ld={"@context":"https://schema.org","@type":"Blog","name":"Little Italy Smoke & Vape Blog","url":url,"publisher":{"@id":f'{D}/#store'},
         "blogPost":[{"@type":"BlogPosting","headline":p['h1'],"url":f"{D}/blog/{p['slug']}/","datePublished":p['date']} for p in posts]}
     items='\n'.join(f'<article style="padding:28px 0;border-top:1px solid #3A3832"><h2 class="disp" style="font-size:36px;margin:0 0 10px"><a href="/blog/{p["slug"]}/" style="text-decoration:none">{p["h1"]}</a></h2><p class="muted" style="margin:0">{p["desc"]}</p></article>' for p in posts)
-    body=f'<div class="wrap art" style="padding-top:64px;padding-bottom:96px"><h1 class="disp" style="font-size:clamp(56px,8vw,104px);margin:0 0 32px">The blog.</h1><p class="lede">Local tips from the 24-hour corner of Little Italy, San Diego.</p>{items}</div>'
+    body=f'<div class="wrap art" style="padding-top:64px;padding-bottom:96px"><h1 class="disp" style="font-size:clamp(56px,8vw,104px);margin:0 0 32px">The Little Italy, San Diego blog.</h1><p class="lede">Local tips from the 24-hour corner of Little Italy, San Diego.</p>{items}</div>'
     open('blog/index.html','w').write(shell(url,'Blog | Little Italy Smoke &amp; Vape, San Diego','Local tips from the 24-hour smoke shop and market in Little Italy, San Diego: late nights, the airport, lottery and more.',ld,body))
 def relink_footers():
     for root,_,files in os.walk('.'):
@@ -78,13 +78,18 @@ def relink_footers():
                 if '/blog/' not in s:
                     s=s.replace('Near the airport</a></nav>','Near the airport</a><a href="/blog/" style="text-decoration:none;display:inline-flex;align-items:center;min-height:44px">Blog</a></nav>')
                     open(p,'w').write(s)
+def lastmod(path):
+    import subprocess, datetime
+    dirty=subprocess.run(['git','status','--porcelain','--',path],capture_output=True,text=True).stdout.strip()
+    d=subprocess.run(['git','log','-1','--format=%cs','--',path],capture_output=True,text=True).stdout.strip()
+    return datetime.date.today().isoformat() if (dirty or not d) else d
 def sitemap():
     urls=[]
     for root,_,files in os.walk('.'):
         if '.git' in root: continue
         if 'index.html' in files: urls.append(root[2:]+'/' if root!='.' else '')
     urls=sorted(urls,key=lambda u:(u.count('/'),u))
-    open('sitemap.xml','w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join(f'  <url>\n    <loc>{D}/{u}</loc>\n  </url>\n' for u in urls)+'</urlset>\n')
+    open('sitemap.xml','w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join(f'  <url>\n    <loc>{D}/{u}</loc>\n    <lastmod>{lastmod(u+"index.html")}</lastmod>\n  </url>\n' for u in urls)+'</urlset>\n')
     return urls
 
 def rebuild_index():

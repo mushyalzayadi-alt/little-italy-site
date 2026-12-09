@@ -11,4 +11,4 @@ post(slug, title, h1, desc, 'YYYY-MM-DD', image, image_alt, html_paragraphs,
 rebuild_index(); relink_footers(); sitemap()
 ```
 
-Images available in `/images/`: storefront-night.jpg, candy-wall.jpg, chips-wall.jpg, shop-interior.jpg.
+Images available in `/images/`: storefront-night.jpg, candy-wall.jpg, chips-wall.jpg, shop-interior.jpg (pass the .jpg name; pages show the matching .webp, and the .jpg is used for link previews). Add a .webp next to any new photo.
