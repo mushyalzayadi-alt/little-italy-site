@@ -22,21 +22,24 @@ PAGES = [
   slug='mushroom-chocolates',
   crumb='Mushroom chocolates & gummies',
   title='Mushroom Chocolates & Gummies in San Diego | Open 24/7',
-  desc='Mushroom chocolates and gummies from TRĒ House and Ryze in Little Italy, San Diego. Open 24 hours, minutes from downtown, the Gaslamp and East Village.',
+  desc='Rize, TRĒ House and Kali Kaps mushroom chocolate bars and gummies in Little Italy, San Diego. Open 24 hours, minutes from downtown and the Gaslamp.',
   h1='Mushroom chocolates &amp; mushroom gummies in San Diego',
   big='Mushroom<br>chocolates.<br><span class="accent">Open 24/7.</span>',
-  lede='Little Italy Smoke &amp; Vape carries mushroom chocolates and mushroom gummies from TRĒ House and Ryze, and we never close. Walk in any hour at 1835 Columbia St, minutes from downtown, the Gaslamp and East Village.',
-  img='shop-interior', img_alt='Shelves inside Little Italy Smoke &amp; Vape, where mushroom chocolates and gummies are sold 24 hours a day in San Diego',
-  about_h='What we<br>carry.',
+  lede='Little Italy Smoke &amp; Vape has a full shelf of mushroom chocolate bars and mushroom gummies from Rize, TRĒ House and Kali Kaps, and we never close. Walk in any hour at 1835 Columbia St, minutes from downtown, the Gaslamp and East Village.',
+  img='shop-interior', img_alt='Inside Little Italy Smoke &amp; Vape, where mushroom chocolates and gummies are sold 24 hours a day in San Diego',
+  about_h='What’s on<br>the shelf.',
+  photo=('mushroom-chocolate-shelf','The mushroom chocolate and gummy shelf at Little Italy Smoke &amp; Vape: Kali Kaps gummies and Rize chocolate bars in a range of flavors', 1200, 778),
   about=[
-   'Our mushroom shelf has chocolate bars and gummies from <strong>TRĒ House</strong> and <strong>Ryze</strong>, two of the better-known names in the category. Everything we sell is packaged and labeled by the brand, so you can read the ingredients and serving information before you buy.',
-   'Stock changes as new flavors and sizes come in. If you are after something specific, call <a href="tel:+16192126849">(619) 212-6849</a> and we will tell you what is on the shelf right now, so you do not make the trip for nothing.',
-   'Most shops downtown close by midnight. We are open 24 hours a day, 7 days a week, so whether it is early morning or after a late night out, the shelf is there when you are.',
+   'This is our mushroom shelf, photographed in the shop. Every product is packaged and labeled by its brand, so you can read the ingredients and serving information before you buy.',
+   '<strong>Rize mushroom chocolate bars</strong> come in two sizes, a 12 g bar and a smaller 5 g bar. Flavors on the shelf include Shortcake Dream, Caramel Crunch, Peanut Butter Crunch, Puffed Crunch, Nutty Crunch, Pebble Crunch, Dark Crunch and Matcha. Rize mushroom gummies are next to the bars.',
+   '<strong>TRĒ House mushroom chocolate bars</strong> come in 15-square bars, including Peanut Butter.',
+   '<strong>Kali Kaps mushroom gummies</strong> by Stay Kind Friends come in Sour Blue Raspberry, Watermelon Bliss, Passion Berry, Black Cherry, Mango Madness, Pineapple Kooler and Sour Green Apple.',
+   'Stock changes as new flavors and sizes come in. Looking for something specific? Call <a href="tel:+16192126849">(619) 212-6849</a> and we’ll tell you what’s on the shelf right now. Most shops downtown close by midnight. We’re open 24 hours a day, 7 days a week.',
   ],
-  cards_h='Grab more<br>while here.',
+  cards_h='Pick your<br>format.',
   cards=[
-   ('Mushroom chocolates', 'Bars &amp;<br>squares', 'Mushroom chocolate bars from TRĒ House and Ryze in a range of flavors. Ask the counter what is in stock today.', 'tel:+16192126849'),
-   ('Mushroom gummies', 'Gummies', 'Mushroom gummies from the same brands, for anyone who prefers gummies to chocolate.', 'tel:+16192126849'),
+   ('Chocolate bars', 'Rize &amp;<br>TRĒ House', 'Rize 12 g and 5 g bars in flavors from Shortcake Dream to Matcha, and TRĒ House 15-square bars.', 'tel:+16192126849'),
+   ('Gummies', 'Kali Kaps<br>&amp; Rize', 'Kali Kaps gummies in seven fruit flavors, plus Rize mushroom gummies.', 'tel:+16192126849'),
    ('Vapes', 'Devices,<br>pods &amp; coils', 'Geekvape, Vaporesso, SMOK, Uwell, Voopoo, Lost Vape and Aspire, plus batteries and chargers.', '/vape-shop/'),
    ('Market', 'Drinks<br>&amp; snacks', 'Cold drinks, iced coffee, chips and international candy, any hour.', '/market/'),
   ],
@@ -44,10 +47,11 @@ PAGES = [
   near_p='Rough drive or rideshare times to 1835 Columbia St with light late-night traffic.',
   near=[('Little Italy','~2 min'),('Gaslamp Quarter','~7 min'),('East Village','~8 min'),('Bankers Hill','~5 min'),('Golden Hill','~10 min')],
   faq=[
-   ('Where can I buy mushroom chocolates in San Diego?', 'Little Italy Smoke &amp; Vape at 1835 Columbia St carries mushroom chocolates and gummies from TRĒ House and Ryze, and we are open 24 hours a day, 7 days a week.'),
-   ('Is there a place open late or 24 hours that sells mushroom chocolates?', 'Yes. We never close, so you can walk in at any hour, minutes from downtown, the Gaslamp and East Village.'),
-   ('What mushroom chocolate and gummy brands do you carry?', 'TRĒ House and Ryze. Flavors and sizes change as new stock comes in, so call (619) 212-6849 to check what is on the shelf today.'),
-   ('Do I need to order ahead?', 'No. Just walk in. If you want a specific product, call first and we will check it is in stock.'),
+   ('Where can I buy mushroom chocolates in San Diego?', 'Little Italy Smoke &amp; Vape at 1835 Columbia St carries mushroom chocolate bars and gummies from Rize, TRĒ House and Kali Kaps, and we’re open 24 hours a day, 7 days a week.'),
+   ('Is there a store open late or 24 hours that sells mushroom chocolates?', 'Yes. We never close, so you can walk in at any hour, minutes from downtown, the Gaslamp and East Village.'),
+   ('What mushroom chocolate brands and flavors do you carry?', 'Rize bars in Shortcake Dream, Caramel Crunch, Peanut Butter Crunch, Puffed Crunch, Nutty Crunch, Pebble Crunch, Dark Crunch and Matcha, plus TRĒ House bars including Peanut Butter. Stock changes, so call (619) 212-6849 to check.'),
+   ('Do you sell mushroom gummies too?', 'Yes. Kali Kaps gummies in Sour Blue Raspberry, Watermelon Bliss, Passion Berry, Black Cherry, Mango Madness, Pineapple Kooler and Sour Green Apple, plus Rize gummies.'),
+   ('Do I need to order ahead?', 'No. Just walk in. If you want a specific product, call first and we’ll check it’s in stock.'),
   ],
  ),
  dict(
@@ -172,7 +176,7 @@ def build(p):
 <img src="/images/{p['img']}.webp" alt="{p['img_alt']}" width="900" height="1200" fetchpriority="high" style="flex:1 1 420px;min-width:0;width:100%;height:auto;min-height:520px;max-height:720px;align-self:stretch;object-fit:cover;object-position:30% 55%;border:1px solid #2A2824">
 </div>
 
-''' + (('<section aria-labelledby="about" style="padding-bottom:0"><div class="wrap"><div style="max-width:820px"><h2 id="about" class="disp h2" style="margin-bottom:24px">' + p['about_h'] + '</h2>' + ''.join(f'<p style="font-size:19px;line-height:1.65;color:#E4DFD5">{x}</p>' for x in p['about']) + '</div></div></section>\n') if p.get('about') else '') + f'''<section aria-labelledby="what">
+''' + (('<section aria-labelledby="about" style="padding-bottom:0"><div class="wrap"><div style="max-width:900px"><h2 id="about" class="disp h2" style="margin-bottom:24px">' + p['about_h'] + '</h2>' + (f'<img src="/images/{p["photo"][0]}.webp" alt="{p["photo"][1]}" width="{p["photo"][2]}" height="{p["photo"][3]}" loading="lazy" style="width:100%;height:auto;border:1px solid #2A2824;margin:8px 0 24px">' if p.get('photo') else '') + ''.join(f'<p style="font-size:19px;line-height:1.65;color:#E4DFD5">{x}</p>' for x in p['about']) + '</div></div></section>\n') if p.get('about') else '') + f'''<section aria-labelledby="what">
 <div class="wrap">
 <div class="split"><h2 id="what" class="disp h2">{p['cards_h']}</h2>
 <p class="muted" style="margin:0;max-width:400px">At 1835 Columbia St in Little Italy, open 24 hours a day, 7 days a week. Tobacco and vape sales 21+ with valid ID.</p></div>
