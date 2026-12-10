@@ -19,6 +19,39 @@ DELIVERY_Q = ('Do you deliver?',
 
 PAGES = [
  dict(
+  slug='mushroom-chocolates',
+  crumb='Mushroom chocolates & gummies',
+  title='Mushroom Chocolates & Gummies in San Diego | Open 24/7',
+  desc='Mushroom chocolates and gummies from TRĒ House and Ryze in Little Italy, San Diego. Open 24 hours, minutes from downtown, the Gaslamp and East Village.',
+  h1='Mushroom chocolates &amp; mushroom gummies in San Diego',
+  big='Mushroom<br>chocolates.<br><span class="accent">Open 24/7.</span>',
+  lede='Little Italy Smoke &amp; Vape carries mushroom chocolates and mushroom gummies from TRĒ House and Ryze, and we never close. Walk in any hour at 1835 Columbia St, minutes from downtown, the Gaslamp and East Village.',
+  img='shop-interior', img_alt='Shelves inside Little Italy Smoke &amp; Vape, where mushroom chocolates and gummies are sold 24 hours a day in San Diego',
+  about_h='What we<br>carry.',
+  about=[
+   'Our mushroom shelf has chocolate bars and gummies from <strong>TRĒ House</strong> and <strong>Ryze</strong>, two of the better-known names in the category. Everything we sell is packaged and labeled by the brand, so you can read the ingredients and serving information before you buy.',
+   'Stock changes as new flavors and sizes come in. If you are after something specific, call <a href="tel:+16192126849">(619) 212-6849</a> and we will tell you what is on the shelf right now, so you do not make the trip for nothing.',
+   'Most shops downtown close by midnight. We are open 24 hours a day, 7 days a week, so whether it is early morning or after a late night out, the shelf is there when you are.',
+  ],
+  cards_h='Grab more<br>while here.',
+  cards=[
+   ('Mushroom chocolates', 'Bars &amp;<br>squares', 'Mushroom chocolate bars from TRĒ House and Ryze in a range of flavors. Ask the counter what is in stock today.', 'tel:+16192126849'),
+   ('Mushroom gummies', 'Gummies', 'Mushroom gummies from the same brands, for anyone who prefers gummies to chocolate.', 'tel:+16192126849'),
+   ('Vapes', 'Devices,<br>pods &amp; coils', 'Geekvape, Vaporesso, SMOK, Uwell, Voopoo, Lost Vape and Aspire, plus batteries and chargers.', '/vape-shop/'),
+   ('Market', 'Drinks<br>&amp; snacks', 'Cold drinks, iced coffee, chips and international candy, any hour.', '/market/'),
+  ],
+  near_h='Close to<br>downtown.',
+  near_p='Rough drive or rideshare times to 1835 Columbia St with light late-night traffic.',
+  near=[('Little Italy','~2 min'),('Gaslamp Quarter','~7 min'),('East Village','~8 min'),('Bankers Hill','~5 min'),('Golden Hill','~10 min')],
+  faq=[
+   ('Where can I buy mushroom chocolates in San Diego?', 'Little Italy Smoke &amp; Vape at 1835 Columbia St carries mushroom chocolates and gummies from TRĒ House and Ryze, and we are open 24 hours a day, 7 days a week.'),
+   ('Is there a place open late or 24 hours that sells mushroom chocolates?', 'Yes. We never close, so you can walk in at any hour, minutes from downtown, the Gaslamp and East Village.'),
+   ('What mushroom chocolate and gummy brands do you carry?', 'TRĒ House and Ryze. Flavors and sizes change as new stock comes in, so call (619) 212-6849 to check what is on the shelf today.'),
+   ('Are these psilocybin or “magic” mushrooms?', 'No. We only sell packaged, labeled products from established brands, and we do not sell psilocybin. Read each package for its ingredients and serving information.'),
+   ('Do I need to order ahead?', 'No. Just walk in. If you want a specific product, call first and we will check it is in stock.'),
+  ],
+ ),
+ dict(
   slug='east-village-gaslamp-smoke-shop',
   crumb='East Village & Gaslamp',
   title='24-Hour Smoke Shop Near East Village & Gaslamp, San Diego',
@@ -140,13 +173,13 @@ def build(p):
 <img src="/images/{p['img']}.webp" alt="{p['img_alt']}" width="900" height="1200" fetchpriority="high" style="flex:1 1 420px;min-width:0;width:100%;height:auto;min-height:520px;max-height:720px;align-self:stretch;object-fit:cover;object-position:30% 55%;border:1px solid #2A2824">
 </div>
 
-<section aria-labelledby="what">
+''' + (('<section aria-labelledby="about" style="padding-bottom:0"><div class="wrap"><div style="max-width:820px"><h2 id="about" class="disp h2" style="margin-bottom:24px">' + p['about_h'] + '</h2>' + ''.join(f'<p style="font-size:19px;line-height:1.65;color:#E4DFD5">{x}</p>' for x in p['about']) + '</div></div></section>\n') if p.get('about') else '') + f'''<section aria-labelledby="what">
 <div class="wrap">
 <div class="split"><h2 id="what" class="disp h2">{p['cards_h']}</h2>
 <p class="muted" style="margin:0;max-width:400px">At 1835 Columbia St in Little Italy, open 24 hours a day, 7 days a week. Tobacco and vape sales 21+ with valid ID.</p></div>
 <div class="cards">
 ''' + '\n'.join(
-        f'<article class="card {"c-dark" if i % 2 == 0 else "c-light"}"><p class="mono {"accent" if i % 2 == 0 else ""}" style="font-size:12px{"" if i % 2 == 0 else ";color:#6B665C"}">{lab}</p><h3 class="disp">{h}</h3><p>{body}</p><p><a href="{href}" style="color:inherit">See more</a></p></article>'
+        f'<article class="card {"c-dark" if i % 2 == 0 else "c-light"}"><p class="mono {"accent" if i % 2 == 0 else ""}" style="font-size:12px{"" if i % 2 == 0 else ";color:#6B665C"}">{lab}</p><h3 class="disp">{h}</h3><p>{body}</p><p><a href="{href}" style="color:inherit">{"Call to check stock" if href.startswith("tel:") else "See more"}</a></p></article>'
         for i, (lab, h, body, href) in enumerate(p['cards'])) + f'''
 </div>
 </div>
