@@ -47,7 +47,6 @@ PAGES = [
    ('Where can I buy mushroom chocolates in San Diego?', 'Little Italy Smoke &amp; Vape at 1835 Columbia St carries mushroom chocolates and gummies from TRĒ House and Ryze, and we are open 24 hours a day, 7 days a week.'),
    ('Is there a place open late or 24 hours that sells mushroom chocolates?', 'Yes. We never close, so you can walk in at any hour, minutes from downtown, the Gaslamp and East Village.'),
    ('What mushroom chocolate and gummy brands do you carry?', 'TRĒ House and Ryze. Flavors and sizes change as new stock comes in, so call (619) 212-6849 to check what is on the shelf today.'),
-   ('Are these psilocybin or “magic” mushrooms?', 'No. We only sell packaged, labeled products from established brands, and we do not sell psilocybin. Read each package for its ingredients and serving information.'),
    ('Do I need to order ahead?', 'No. Just walk in. If you want a specific product, call first and we will check it is in stock.'),
   ],
  ),
