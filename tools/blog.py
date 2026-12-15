@@ -7,6 +7,7 @@ style=re.search(r'<style>.*?</style>',home,re.S).group(0)
 fonts='\n'.join(re.findall(r'<link rel="preconnect"[^>]*>|<link href="https://fonts[^>]*>',home))
 header=re.search(r'<header>.*?</header>',home,re.S).group(0)
 footer=re.search(r'<footer>.*?</footer>',home,re.S).group(0)
+gate=re.search(r'<div id="gate".*?</script>\n',home,re.S).group(0)
 if '/blog/' not in footer:
     footer=footer.replace('Near the airport</a></nav>','Near the airport</a><a href="/blog/" style="text-decoration:none;display:inline-flex;align-items:center;min-height:44px">Blog</a></nav>')
 ART_CSS='<style>.art{max-width:720px}.art h2{font-family:\'Big Shoulders Display\',Impact,sans-serif;text-transform:uppercase;font-weight:900;font-size:40px;line-height:.95;margin:48px 0 12px}.art p,.art li{font-size:18px;line-height:1.65;color:#E4DFD5}.art a{color:#3DB2FF}.art a.btn{color:#0F0E0C}.art ul{padding-left:22px}.cta{margin-top:48px;padding:28px;border:1px solid #3A3832;background:#1A1916}.cta p{margin:0 0 16px}</style>'
@@ -40,7 +41,7 @@ def shell(url,title,desc,ld,body,img=None):
 {body}
 </main>
 {footer}
-</body>
+{gate}</body>
 </html>
 '''
 def post(slug,title,h1,desc,date,img,img_alt,paras,cta_text,cta_href,cta_label,sources):

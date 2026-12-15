@@ -184,7 +184,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}
 <iframe title="Map to Little Italy Smoke &amp; Vape, 1835 Columbia St, San Diego" src="https://www.google.com/maps?q=Little+Italy+Smoke+%26+Vape,+1835+Columbia+St,+San+Diego,+CA+92101&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
 </div>
 </section>
-<section style="padding:48px 0;border-top:1px solid #2A2824"><div class="wrap"><p class="mono accent" style="font-size:12px">Also on our shelves</p><p style="font-size:21px;max-width:720px;margin:8px 0 0">Mushroom chocolate bars and gummies from Rize, TRĒ House and Road Trip, 24 hours a day. See our <a href="/mushroom-chocolates/" style="color:#3DB2FF">mushroom chocolates</a> and <a href="/mushroom-gummies/" style="color:#3DB2FF">mushroom gummies</a>.</p></div></section>
+<section style="padding:48px 0;border-top:1px solid #2A2824"><div class="wrap"><p class="mono accent" style="font-size:12px">Also on our shelves</p><p style="font-size:21px;max-width:720px;margin:8px 0 0">Mushroom chocolate bars and gummies from Rize and Road Trip, 24 hours a day. See our <a href="/mushroom-chocolates/" style="color:#3DB2FF">mushroom chocolates</a> and <a href="/mushroom-gummies/" style="color:#3DB2FF">mushroom gummies</a>.</p></div></section>
 </main>
 <footer>
 <div class="wrap">
@@ -193,5 +193,20 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}
 <span>Tobacco and vape sales 21+ with valid ID. Lottery 18+.</span>
 </div>
 </footer>
+<div id="gate" role="dialog" aria-modal="true" aria-labelledby="gateh">
+<div>
+<p id="gateh" class="disp" style="font-size:56px">Are you 21<br>or older?</p>
+<p class="muted" style="margin:0">You must be 21+ to view tobacco and vape products.</p>
+<div class="row" style="justify-content:center">
+<button class="btn btn-accent" id="yes">Yes, I’m 21+</button>
+<a class="btn btn-line" href="https://www.google.com">No</a>
+</div>
+</div>
+</div>
+<script>
+(function(){var g=document.getElementById('gate'),k='age21';var ok=false;try{ok=localStorage.getItem(k)==='1'}catch(e){}
+if(!ok){g.classList.add('on')}
+document.getElementById('yes').onclick=function(){try{localStorage.setItem(k,'1')}catch(e){}g.classList.remove('on')};})();
+</script>
 </body>
 </html>
